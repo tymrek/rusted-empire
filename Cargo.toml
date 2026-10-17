@@ -1,0 +1,26 @@
+[package]
+name = "vms-empire"
+version = "1.23.0"
+edition = "2021"
+description = "Rust port of vms-empire, the classic Empire wargame (C23 original by Chuck Simmons, Eric S. Raymond et al.)"
+license = "GPL-2.0-or-later"
+rust-version = "1.80"
+
+[lib]
+name = "vms_empire"
+path = "src/lib.rs"
+
+[[bin]]
+name = "vms-empire"
+path = "src/main.rs"
+
+[dependencies]
+crossterm = "0.29"
+
+[features]
+# Mirrors compiling the C original with -DDEBUG: run the full data-structure
+# consistency check (check()) on every scan().
+debug-checks = []
+
+[profile.release]
+opt-level = 3
