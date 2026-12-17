@@ -6,6 +6,7 @@ Workflow: `~/Rust/dev-workflow/WORKFLOW.md`. `design/` = plans and parking lot (
 
 | File | Authoritative for |
 |---|---|
+| `STATUS.md` | current state, open questions, next steps; read it first |
 | `README.md` | overview |
 | `docs/MANUAL.md` | player manual |
 | `docs/DEVELOPING.md` | developer notes |
